@@ -1,1 +1,1 @@
-Welcome to the Donming-SE wiki!
+Welcome to the Dongmin-SE wiki!
