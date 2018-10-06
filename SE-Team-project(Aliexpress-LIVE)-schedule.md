@@ -1,4 +1,5 @@
 **Schedule**
+
 (1) Target system analysis: 10/18
 - Choose a target system among some candidates
 (Target system: Live commerce platform based on streaming service, such as TAOBAO, Aliexpress LIVE, and so on)
